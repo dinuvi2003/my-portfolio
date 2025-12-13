@@ -5,7 +5,7 @@ export default function About() {
   return (
     <section
       id="about"
-      className="min-h-screen bg-[#020617] text-white flex flex-col items-center py-20"
+      className="min-h-screen bg-black text-white flex flex-col items-center py-20"
     >
       <h2 className="text-4xl font-bold text-blue-400 mb-12">About Me</h2>
 
